@@ -12,9 +12,9 @@ At around six in the afternoon, somehow the sun was at half-mast, and looked lik
 
 The green and brown leaves seemed to possess a symmetry to their swaying, that beside the dark water, appealed to my mind. The sunlight in its fading moments held everything in a heavenly clasp. I think that is when I first felt it. It was a tightening in my chest, the kind that comes before a great cry. But there were no tears. I considered myself a poet but could conjure no words sufficient for this scene unfolding before me, so intangible in its splendor. I could not argue what meaning it possessed, or what natural faculty bestowed it this grandeur. What, then, was responsible?
 
-Had the civic engineer anticipated this? Had he foreseen the harmony of all these distinct parts, that when they worked in tandem a rivalless beauty would appear? I doubted it.
+Had the civil engineer anticipated this? Had he foreseen the harmony of all these distinct parts, that when they worked in tandem a rivalless beauty would appear? I doubted it.
 
-Had the architect of this fine levee been a group, expert in beauty’s manifestation? What if a hundred poets had come together, with a hundred artists, and a hundred civic engineers, and all collaborated to generate this splendor? Was that feasible?
+Had the architect of this fine levee been a group, expert in beauty’s manifestation? What if a hundred poets had come together, with a hundred artists, and a hundred civil engineers, and all collaborated to generate this splendor? Was that feasible?
 
 No; perhaps, the thought suddenly arose, it had not been human at all. For one, I could not explain its beauty by any measurable standard. It had the effect which operated from every angle you looked. And when you tried to capture it with a camera, the technology somehow failed to capture what your eyes held, as if the scene possessed something divinely-inspired which only human eyes were meant to behold.
 
