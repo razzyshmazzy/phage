@@ -29,10 +29,10 @@ body_class: poetry
   {% assign poems = site.posts | where: "category", "poetry" %}
 
   {% if poems.size > 0 %}
-    <!-- Poems grouped by academic year (Junior, then Sophomore, then Freshman).
+    <!-- Poems grouped by academic year (Senior, then Junior, Sophomore, Freshman).
          Each section is its own length-sized collage. Bodies are NOT pre-rendered
          (that made scrolling laggy) — blog.js fetches each poem on click. -->
-    {% assign years = "junior,sophomore,freshman" | split: "," %}
+    {% assign years = "senior,junior,sophomore,freshman" | split: "," %}
     {% for yr in years %}
       {% assign secposts = poems | where: "year", yr %}
       {% if secposts.size > 0 %}
