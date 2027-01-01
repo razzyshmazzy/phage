@@ -168,6 +168,14 @@ body.feed .card-head { padding: 0 2px; }
   padding: 8%;
 }
 
+/* New Year's joke: hovering the Lowbrow Entertainment card swaps the picture to
+   Soma, then flips back the moment the pointer leaves. It's the same <img>, so
+   the per-tile torn frame feed.js applied stays put — only the picture inside
+   changes. */
+.card[data-post="lowbrow-entertainment"]:hover .card-image {
+  content: url("img/soma.png");
+}
+
 .card {
   display: flex;
   flex-direction: column;
